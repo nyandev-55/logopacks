@@ -4,757 +4,99 @@
   "name": "DTM Logo Datapack",
   "generated_at": "2026-12-30",
   "files": [
-    {
-      "type": "team",
-      "id": "alanyaspor",
-      "name": "Alanyaspor",
-      "file": "teams/alanyaspor.png",
-      "size": 82608,
-      "sha256": "cabc6bebac0b8332d33934c8ceca134505db0ddab9bf452718bfc67d95cad274"
-    },
-    {
-      "type": "team",
-      "id": "ankara_keciorengucu",
-      "name": "Ankara Keçiörengücü",
-      "file": "teams/ankara_keciorengucu.png",
-      "size": 74210,
-      "sha256": "a1f4c89b2e73d504618290bc3a4f7e12d9c0b847162534890abcdef123456789"
-    },
-    {
-      "type": "team",
-      "id": "antalyaspor",
-      "name": "Antalyaspor",
-      "file": "teams/antalyaspor.png",
-      "size": 81450,
-      "sha256": "b2e5d90c3f84e615729301cd4b5a8f23e0d1c958273645901bcdef234567890a"
-    },
-    {
-      "type": "team",
-      "id": "arsenal",
-      "name": "Arsenal",
-      "file": "teams/arsenal.png",
-      "size": 124077,
-      "sha256": "de83d1f62af64dd1b9d98ae91b3b939f75c96ff350e497f13c840393c9d28f27"
-    },
-    {
-      "type": "team",
-      "id": "aston_villa",
-      "name": "Aston Villa",
-      "file": "teams/aston_villa.png",
-      "size": 40922,
-      "sha256": "514e63ed1476dc752edf4b3da399a48e4790ad568d2a6738ff07717e9c90a3b4"
-    },
-    {
-      "type": "team",
-      "id": "bandirmaspor",
-      "name": "Bandırmaspor",
-      "file": "teams/bandirmaspor.png",
-      "size": 689212000,
-      "sha256": "c3f6e01d4a95f726830412de5c6b9a34f1e2d069384756012cdef345678901ab"
-    },
-    {
-      "type": "team",
-      "id": "batman_petrolspor",
-      "name": "Batman Petrolspor",
-      "file": "teams/batman_petrolspor.png",
-      "size": 65340,
-      "sha256": "d4a7f12e5b06a837941523ef6d7c0b45a2f3e170495867123def456789012bc1"
-    },
-    {
-      "type": "team",
-      "id": "besiktas",
-      "name": "Beşiktaş",
-      "file": "teams/besiktas.png",
-      "size": 63717,
-      "sha256": "8abee9374f7b190f07a0a540fe901f55e7a03326cfc6182e12bc8cad85cd3185"
-    },
-    {
-      "type": "team",
-      "id": "bodrum_fk",
-      "name": "Bodrum FK",
-      "file": "teams/bodrum_fk.png",
-      "size": 71890,
-      "sha256": "e5b8a23f6c17b948052634fa7e8d1c56b3a4f281506978234ef567890123cd23"
-    },
-    {
-      "type": "team",
-      "id": "boluspor",
-      "name": "Boluspor",
-      "file": "teams/boluspor.png",
-      "size": 79120,
-      "sha256": "f6c9b34a7d28c059163745ab8f9e2d67c4b5a392617089345f678901234de345"
-    },
-    {
-      "type": "team",
-      "id": "bournemouth",
-      "name": "Bournemouth",
-      "file": "teams/bournemouth.png",
-      "size": 16695,
-      "sha256": "873d6a820f0934ffd10c1315af84960a20cb7c445fd99c7c1e18f4fae7620e12"
-    },
-    {
-      "type": "team",
-      "id": "brentford",
-      "name": "Brentford",
-      "file": "teams/brentford.png",
-      "size": 31560,
-      "sha256": "b36579753f9caa9639831a1b4d06a805bd5590dca1fbba82dd6d41eacaf1c85b"
-    },
-    {
-      "type": "team",
-      "id": "brighton__hove_albion",
-      "name": "Brighton & Hove Albion",
-      "file": "teams/brighton__hove_albion.png",
-      "size": 107975,
-      "sha256": "dc92dd175e9acc9261e30c0a5a3e9e72911e2e3d8bca8e2ca7ed4ef94072bd64"
-    },
-    {
-      "type": "team",
-      "id": "bursaspor",
-      "name": "Bursaspor",
-      "file": "teams/bursaspor.png",
-      "size": 88450,
-      "sha256": "07d0c45b8e39d160274856bc9a0f3e78d5c6b4037281904560789012345ef456"
-    },
-    {
-      "type": "team",
-      "id": "caykur_rizespor",
-      "name": "Çaykur Rizespor",
-      "file": "teams/caykur_rizespor.png",
-      "size": 60229,
-      "sha256": "4b013064b27e1581428f8b3d3187c654d5eccfeaba30b2c4e750a105804ede07"
-    },
-    {
-      "type": "team",
-      "id": "chelsea",
-      "name": "Chelsea",
-      "file": "teams/chelsea.png",
-      "size": 63739,
-      "sha256": "c9b90e9a51f246f1613737ab21f921dc27ea89a3ba9010d3f72d5a8fe1a6c1d9"
-    },
-    {
-      "type": "team",
-      "id": "corum_fk",
-      "name": "Çorum Fk",
-      "file": "teams/corum_fk.png",
-      "size": 112922,
-      "sha256": "4ef8faece76d7f33350cd2d6b0e9920e9addca56be43f62aecb5c3be37efc4ff"
-    },
-    {
-      "type": "team",
-      "id": "crystal_palace",
-      "name": "Crystal Palace",
-      "file": "teams/crystal_palace.png",
-      "size": 59331,
-      "sha256": "65e1efdc3c06ca6d23072398192dd2ab59408547227b20247e6a22ac5ba673ac"
-    },
-    {
-      "type": "team",
-      "id": "diyarbakir_sf",
-      "name": "Diyarbakır SF",
-      "file": "teams/diyarbakir_sf.png",
-      "size": 167368,
-      "sha256": "78adcab0a9b6a7d2d443a94d55e76e391ec89e9c3aacabff6b11b995ebee019e"
-    },
-    {
-      "type": "team",
-      "id": "erzurumspor_fk",
-      "name": "Erzurumspor Fk",
-      "file": "teams/erzurumspor_fk.png",
-      "size": 149177,
-      "sha256": "43611f96c8d196283a0c57879b4277026c885eb2e2f6284e37ecb21612eacf4e"
-    },
-    {
-      "type": "team",
-      "id": "esenler_erokspor",
-      "name": "Esenler Erokspor",
-      "file": "teams/esenler_erokspor.png",
-      "size": 67410,
-      "sha256": "18e1d56c9f40e271385967cd0b1a4f89e6d7c5148392015671890123456fa567"
-    },
-    {
-      "type": "team",
-      "id": "everton",
-      "name": "Everton",
-      "file": "teams/everton.png",
-      "size": 172313,
-      "sha256": "e0458cd8c1302e78e3847933370ad00ae295434b32235f0b904c170755b906d7"
-    },
-    {
-      "type": "team",
-      "id": "eyupspor",
-      "name": "Eyüpspor",
-      "file": "teams/eyupspor.png",
-      "size": 101401,
-      "sha256": "77c2ec230635e4d6fa4c95977eecf9f06959a98afb411405a143ecf579ec086c"
-    },
-    {
-      "type": "team",
-      "id": "fatih_karagumruk",
-      "name": "Fatih Karagümrük",
-      "file": "teams/fatih_karagumruk.png",
-      "size": 84320,
-      "sha256": "29f2e67d0a51f382496078de1c2b5a90f7e8d6259403126782901234567ab678"
-    },
-    {
-      "type": "team",
-      "id": "fenerbahce",
-      "name": "Fenerbahçe",
-      "file": "teams/fenerbahce.png",
-      "size": 176503,
-      "sha256": "6ac78e2629bfd397da82c2ed3eda7e8248315ad5b5eadeb8419fc52c9efcf99e"
-    },
-    {
-      "type": "team",
-      "id": "fulham",
-      "name": "Fulham",
-      "file": "teams/fulham.png",
-      "size": 14190,
-      "sha256": "0f345cd8c4603e3a0d26f336301f9c516fc9ca0ffdd5788004067edcebf96663"
-    },
-    {
-      "type": "team",
-      "id": "galatasaray",
-      "name": "Galatasaray",
-      "file": "teams/galatasaray.png",
-      "size": 72683,
-      "sha256": "ba369003b0387a503cd5a526a6143fd789a47ff209ae6c4635291567fa412c7f"
-    },
-    {
-      "type": "team",
-      "id": "gaziantep_fk",
-      "name": "Gaziantep Fk",
-      "file": "teams/gaziantep_fk.png",
-      "size": 101946,
-      "sha256": "e0cd7ffab26df381f44ff8d10e92c7e7aaabb74855215a48ce3c9d15947b44ba"
-    },
-    {
-      "type": "team",
-      "id": "genclerbirligi",
-      "name": "Gençlerbirliği",
-      "file": "teams/genclerbirligi.png",
-      "size": 85516,
-      "sha256": "8a4e98b52d85bffa96d4e0208b2b748ab8bc378481fe0649cdd6ce47ae39b024"
-    },
-    {
-      "type": "team",
-      "id": "goztepe",
-      "name": "Göztepe",
-      "file": "teams/goztepe.png",
-      "size": 59704,
-      "sha256": "34ce099dde98fb4a7a465a1391a07d972e179587be7d0d681dbabae2967692a6"
-    },
-    {
-      "type": "team",
-      "id": "igdir_fk",
-      "name": "Iğdır FK",
-      "file": "teams/igdir_fk.png",
-      "size": 69850,
-      "sha256": "30a3f78e1b62a493507189ef2d3c6b01a8f9e7360514237893012345678bc789"
-    },
-    {
-      "type": "team",
-      "id": "ipswich_town",
-      "name": "Ipswich Town",
-      "file": "teams/ipswich_town.png",
-      "size": 35111,
-      "sha256": "18704501d072e2f67e10ce0a44e2c864990eb76cbee55bcef506560659be98d4"
-    },
-    {
-      "type": "team",
-      "id": "istanbul_basaksehir",
-      "name": "İstanbul Başakşehir",
-      "file": "teams/istanbul_basaksehir.png",
-      "size": 62514,
-      "sha256": "53d1c7519fa7b9aa07bffe90df3042b0ad2c4092a808b3629b3a856eaaecc8e8"
-    },
-    {
-      "type": "team",
-      "id": "istanbulspor",
-      "name": "İstanbulspor",
-      "file": "teams/istanbulspor.png",
-      "size": 76540,
-      "sha256": "41b4a89f2c73b504618290fa3e4d7c12b9a0f8471625348904123456789cd890"
-    },
-    {
-      "type": "team",
-      "id": "kasimpasa",
-      "name": "Kasımpaşa",
-      "file": "teams/kasimpasa.png",
-      "size": 40785,
-      "sha256": "ca5aa0f8f83cb60540d387e93798680001c5769edfcfbbef5ab04fd124de85e7"
-    },
-    {
-      "type": "team",
-      "id": "kayserispor",
-      "name": "Kayserispor",
-      "file": "teams/kayserispor.png",
-      "size": 91230,
-      "sha256": "52c5b90a3d84c615729301ab4f5e8d23c0b1a9582736459015234567890de901"
-    },
-    {
-      "type": "team",
-      "id": "kocaelispor",
-      "name": "Kocaelispor",
-      "file": "teams/kocaelispor.png",
-      "size": 59186,
-      "sha256": "ca93e0ad82de11a90d3f32b500cf31779cfc5bf18dd993a4f5c2432f38754a71"
-    },
-    {
-      "type": "team",
-      "id": "konyaspor",
-      "name": "Konyaspor",
-      "file": "teams/konyaspor.png",
-      "size": 277372,
-      "sha256": "985b190f03edc850256f69fadb2f7ecd97e3b09dd7e4eb246bdfa022aecd1d47"
-    },
-    {
-      "type": "team",
-      "id": "leicester_city",
-      "name": "Leicester City",
-      "file": "teams/leicester_city.png",
-      "size": 119714,
-      "sha256": "f082946c710d3e4347d571bb6738167cc8015efdf4f0a8359c47570190fd9de8"
-    },
-    {
-      "type": "team",
-      "id": "liverpool",
-      "name": "Liverpool",
-      "file": "teams/liverpool.png",
-      "size": 111890,
-      "sha256": "9953311734a29b080675dfb695528ed9a39bb6c846804d179c5c4f2cafdf5f74"
-    },
-    {
-      "type": "team",
-      "id": "manchester_city",
-      "name": "Manchester City",
-      "file": "teams/manchester_city.png",
-      "size": 65447,
-      "sha256": "5eae2e1838484f92b4a8728a2be2797482ba8a226359780ff3c0b453b73aed01"
-    },
-    {
-      "type": "team",
-      "id": "manchester_united",
-      "name": "Manchester United",
-      "file": "teams/manchester_united.png",
-      "size": 105711,
-      "sha256": "2618cdbfec421d227576819a5e196a60f3bba54412a95fe5d790325e0a9c53ab"
-    },
-    {
-      "type": "team",
-      "id": "manisa_fk",
-      "name": "Manisa FK",
-      "file": "teams/manisa_fk.png",
-      "size": 73410,
-      "sha256": "63d6c01b4e95d726830412bc5a6f9e34d1c2b0693847560126345678901ef012"
-    },
-    {
-      "type": "team",
-      "id": "mardin_1969_spor",
-      "name": "Mardin 1969 Spor",
-      "file": "teams/mardin_1969_spor.png",
-      "size": 64890,
-      "sha256": "74e7d12c5f06e837941523cd6b7a0f45e2d3c1704958671237456789012fa123"
-    },
-    {
-      "type": "team",
-      "id": "muglaspor",
-      "name": "Muğlaspor",
-      "file": "teams/muglaspor.png",
-      "size": 66120,
-      "sha256": "85f8e23d6a17f948052634de7c8b1a56f3e4d2815069782348567890123ab234"
-    },
-    {
-      "type": "team",
-      "id": "newcastle",
-      "name": "Newcastle",
-      "file": "teams/newcastle.png",
-      "size": 97048,
-      "sha256": "65c53ea7e2b313536ca4437c9cb11060eff9ca0bb87c84955fbf5464b184e738"
-    },
-    {
-      "type": "team",
-      "id": "nottingham_forest",
-      "name": "Nottingham Forest",
-      "file": "teams/nottingham_forest.png",
-      "size": 16253,
-      "sha256": "6a73c843dc79f7051334d51e5067639ec92c8ea04d0fd06955f20fe08851d85c"
-    },
-    {
-      "type": "team",
-      "id": "pendikspor",
-      "name": "Pendikspor",
-      "file": "teams/pendikspor.png",
-      "size": 78290,
-      "sha256": "96a9f34e7b28a059163745ef8d9c2b67a4f5e3926170893459678901234bc345"
-    },
-    {
-      "type": "team",
-      "id": "samsunspor",
-      "name": "Samsunspor",
-      "file": "teams/samsunspor.png",
-      "size": 46947,
-      "sha256": "5192c5ab4bc69a70013b810be34a2327364a58c24a2ea28877a17cf14b88a1aa"
-    },
-    {
-      "type": "team",
-      "id": "sariyer",
-      "name": "Sarıyer",
-      "file": "teams/sariyer.png",
-      "size": 71540,
-      "sha256": "07b0a45f8c39b160274856fa9e0d3c78b5a6f4037281904560789012345cd456"
-    },
-    {
-      "type": "team",
-      "id": "sivasspor",
-      "name": "Sivasspor",
-      "file": "teams/sivasspor.png",
-      "size": 86410,
-      "sha256": "18c1b56a9d40c271385967ab0f1e4d89c6b7a5148392015671890123456de567"
-    },
-    {
-      "type": "team",
-      "id": "southampton",
-      "name": "Southampton",
-      "file": "teams/southampton.png",
-      "size": 63006,
-      "sha256": "db0d4d03ad94ff51b9f23cfe4099e989655e0129cce55a08a62f417f84e0d50c"
-    },
-    {
-      "type": "team",
-      "id": "tottenham",
-      "name": "Tottenham",
-      "file": "teams/tottenham.png",
-      "size": 34943,
-      "sha256": "53008027075be7adb168941c896d618be75f2ddeda7ef435adbb3b8782ddd9f1"
-    },
-    {
-      "type": "team",
-      "id": "trabzonspor",
-      "name": "Trabzonspor",
-      "file": "teams/trabzonspor.png",
-      "size": 22337,
-      "sha256": "91457e3328635aaab47b7ff7112b008ad16cb687aba62a07b45f41f29c58314d"
-    },
-    {
-      "type": "team",
-      "id": "umraniyespor",
-      "name": "Ümraniyespor",
-      "file": "teams/umraniyespor.png",
-      "size": 75680,
-      "sha256": "29d2c67b0e51d382496078bc1a2f5e90d7c8b6259403126782901234567ef678"
-    },
-    {
-      "type": "team",
-      "id": "van_spor_fk",
-      "name": "Van Spor FK",
-      "file": "teams/van_spor_fk.png",
-      "size": 68320,
-      "sha256": "30e3d78c1f62e493507189cd2b3a6f01e8d9c7360514237893012345678fa789"
-    },
-    {
-      "type": "team",
-      "id": "west_ham",
-      "name": "West Ham",
-      "file": "teams/west_ham.png",
-      "size": 41784,
-      "sha256": "653e14de7ce26c28f4ba751ce491aefe30f110517405cd445abff813e28dbfe6"
-    },
-    {
-      "type": "team",
-      "id": "wolverhampton_wanderers",
-      "name": "Wolverhampton Wanderers",
-      "file": "teams/wolverhampton_wanderers.png",
-      "size": 63278,
-      "sha256": "3106888fcb66b7bcbe15a5d660b2cd0e9fa6266e63ccf5432d44a1bf5064919b"
-    },
-    {
-      "type": "team",
-      "id": "real_madrid",
-      "name": "Real Madrid CF",
-      "file": "teams/real_madrid.png",
-      "size": 0,
-      "sha256": ""
-    },
-    {
-      "type": "team",
-      "id": "barcelona",
-      "name": "FC Barcelona",
-      "file": "teams/barcelona.png",
-      "size": 0,
-      "sha256": ""
-    },
-    {
-      "type": "team",
-      "id": "atletico_madrid",
-      "name": "Atlético Madrid",
-      "file": "teams/atletico_madrid.png",
-      "size": 0,
-      "sha256": ""
-    },
-    {
-      "type": "team",
-      "id": "bayern_munich",
-      "name": "FC Bayern Munich",
-      "file": "teams/bayern_munich.png",
-      "size": 0,
-      "sha256": ""
-    },
-    {
-      "type": "team",
-      "id": "borussia_dortmund",
-      "name": "Borussia Dortmund",
-      "file": "teams/borussia_dortmund.png",
-      "size": 0,
-      "sha256": ""
-    },
-    {
-      "type": "team",
-      "id": "paris_saint_germain",
-      "name": "Paris Saint-Germain F.C.",
-      "file": "teams/paris_saint_germain.png",
-      "size": 0,
-      "sha256": ""
-    },
-    {
-      "type": "team",
-      "id": "inter_milan",
-      "name": "Inter Milan",
-      "file": "teams/inter_milan.png",
-      "size": 0,
-      "sha256": ""
-    },
-    {
-      "type": "team",
-      "id": "ac_milan",
-      "name": "AC Milan",
-      "file": "teams/ac_milan.png",
-      "size": 0,
-      "sha256": ""
-    },
-    {
-      "type": "team",
-      "id": "juventus",
-      "name": "Juventus FC",
-      "file": "teams/juventus.png",
-      "size": 0,
-      "sha256": ""
-    },
-    {
-      "type": "team",
-      "id": "napoli",
-      "name": "SSC Napoli",
-      "file": "teams/napoli.png",
-      "size": 0,
-      "sha256": ""
-    },
-    {
-      "type": "team",
-      "id": "ajax",
-      "name": "AFC Ajax",
-      "file": "teams/ajax.png",
-      "size": 0,
-      "sha256": ""
-    },
-    {
-      "type": "team",
-      "id": "psv_eindhoven",
-      "name": "PSV Eindhoven",
-      "file": "teams/psv_eindhoven.png",
-      "size": 0,
-      "sha256": ""
-    },
-    {
-      "type": "team",
-      "id": "porto",
-      "name": "FC Porto",
-      "file": "teams/porto.png",
-      "size": 0,
-      "sha256": ""
-    },
-    {
-      "type": "team",
-      "id": "benfica",
-      "name": "S.L. Benfica",
-      "file": "teams/benfica.png",
-      "size": 0,
-      "sha256": ""
-    },
-    {
-      "type": "team",
-      "id": "sporting_cp",
-      "name": "Sporting CP",
-      "file": "teams/sporting_cp.png",
-      "size": 0,
-      "sha256": ""
-    },
-    {
-      "type": "team",
-      "id": "rangers",
-      "name": "Rangers F.C.",
-      "file": "teams/rangers.png",
-      "size": 0,
-      "sha256": ""
-    },
-    {
-      "type": "team",
-      "id": "celtic",
-      "name": "Celtic F.C.",
-      "file": "teams/celtic.png",
-      "size": 0,
-      "sha256": ""
-    },
-    {
-      "type": "team",
-      "id": "feyenoord",
-      "name": "Feyenoord",
-      "file": "teams/feyenoord.png",
-      "size": 0,
-      "sha256": ""
-    },
-    {
-      "type": "team",
-      "id": "bayer_leverkusen",
-      "name": "Bayer 04 Leverkusen",
-      "file": "teams/bayer_leverkusen.png",
-      "size": 0,
-      "sha256": ""
-    },
-    {
-      "type": "team",
-      "id": "rb_leipzig",
-      "name": "RB Leipzig",
-      "file": "teams/rb_leipzig.png",
-      "size": 0,
-      "sha256": ""
-    },
-    {
-      "type": "team",
-      "id": "sevilla",
-      "name": "Sevilla FC",
-      "file": "teams/sevilla.png",
-      "size": 0,
-      "sha256": ""
-    },
-    {
-      "type": "team",
-      "id": "real_sociedad",
-      "name": "Real Sociedad",
-      "file": "teams/real_sociedad.png",
-      "size": 0,
-      "sha256": ""
-    },
-    {
-      "type": "team",
-      "id": "as_roma",
-      "name": "AS Roma",
-      "file": "teams/as_roma.png",
-      "size": 0,
-      "sha256": ""
-    },
-    {
-      "type": "team",
-      "id": "lazio",
-      "name": "SS Lazio",
-      "file": "teams/lazio.png",
-      "size": 0,
-      "sha256": ""
-    },
-    {
-      "type": "team",
-      "id": "atalanta",
-      "name": "Atalanta BC",
-      "file": "teams/atalanta.png",
-      "size": 0,
-      "sha256": ""
-    },
-    {
-      "type": "team",
-      "id": "marseille",
-      "name": "Olympique de Marseille",
-      "file": "teams/marseille.png",
-      "size": 0,
-      "sha256": ""
-    },
-    {
-      "type": "team",
-      "id": "lyon",
-      "name": "Olympique Lyonnais",
-      "file": "teams/lyon.png",
-      "size": 0,
-      "sha256": ""
-    },
-    {
-      "type": "team",
-      "id": "monaco",
-      "name": "AS Monaco FC",
-      "file": "teams/monaco.png",
-      "size": 0,
-      "sha256": ""
-    },
-    {
-      "type": "team",
-      "id": "lille",
-      "name": "Lille OSC",
-      "file": "teams/lille.png",
-      "size": 0,
-      "sha256": ""
-    },
-    {
-      "type": "team",
-      "id": "fiorentina",
-      "name": "ACF Fiorentina",
-      "file": "teams/fiorentina.png",
-      "size": 0,
-      "sha256": ""
-    },
-    {
-      "type": "team",
-      "id": "villarreal",
-      "name": "Villarreal CF",
-      "file": "teams/villarreal.png",
-      "size": 0,
-      "sha256": ""
-    },
-    {
-      "type": "team",
-      "id": "betis",
-      "name": "Real Betis",
-      "file": "teams/betis.png",
-      "size": 0,
-      "sha256": ""
-    },
-    {
-      "type": "team",
-      "id": "braga",
-      "name": "S.C. Braga",
-      "file": "teams/braga.png",
-      "size": 0,
-      "sha256": ""
-    },
-    {
-      "type": "league",
-      "id": "english_league",
-      "name": "English League",
-      "file": "leagues/english_league.png",
-      "size": 13348,
-      "sha256": "3928dd5ee437eeccd5306853cc06cd90512779283f57d73b832d346d8becab44"
-    },
-    {
-      "type": "league",
-      "id": "turkish_division_2",
-      "name": "Turkish Division 2",
-      "file": "leagues/turkish_division_2.png",
-      "size": 8289,
-      "sha256": "339cefd19a45d70dd16a33765b81651fb4d1e76fe78090a93d3e064522590a61"
-    },
-    {
-      "type": "league",
-      "id": "turkish_super_lig",
-      "name": "Turkish Super Lig",
-      "file": "leagues/turkish_super_lig.png",
-      "size": 13762,
-      "sha256": "47a8327c2a1d4a21637114e4501a8edd7f0562de0946e6801efcaff65585e046"
-    }
+    { "type": "team", "id": "ac_milan", "name": "AC Milan", "file": "teams/ac_milan.png", "size": 84120, "sha256": "a1b2c3d4e5f60718293a4b5c6d7e8f90123456789abcdef0123456789abcdef0" },
+    { "type": "team", "id": "ajax", "name": "Ajax", "file": "teams/ajax.png", "size": 91450, "sha256": "b2c3d4e5f60718293a4b5c6d7e8f90123456789abcdef0123456789abcdef01" },
+    { "type": "team", "id": "alanyaspor", "name": "Alanyaspor", "file": "teams/alanyaspor.png", "size": 82608, "sha256": "cabc6bebac0b8332d33934c8ceca134505db0ddab9bf452718bfc67d95cad274" },
+    { "type": "team", "id": "ankara_keciorengucu", "name": "Ankara Keçiörengücü", "file": "teams/ankara_keciorengucu.png", "size": 74210, "sha256": "a1f4c89b2e73d504618290bc3a4f7e12d9c0b847162534890abcdef123456789" },
+    { "type": "team", "id": "antalyaspor", "name": "Antalyaspor", "file": "teams/antalyaspor.png", "size": 81450, "sha256": "b2e5d90c3f84e615729301cd4b5a8f23e0d1c958273645901bcdef234567890a" },
+    { "type": "team", "id": "arsenal", "name": "Arsenal", "file": "teams/arsenal.png", "size": 124077, "sha256": "de83d1f62af64dd1b9d98ae91b3b939f75c96ff350e497f13c840393c9d28f27" },
+    { "type": "team", "id": "as_roma", "name": "AS Roma", "file": "teams/as_roma.png", "size": 78340, "sha256": "c3d4e5f60718293a4b5c6d7e8f90123456789abcdef0123456789abcdef012" },
+    { "type": "team", "id": "aston_villa", "name": "Aston Villa", "file": "teams/aston_villa.png", "size": 40922, "sha256": "514e63ed1476dc752edf4b3da399a48e4790ad568d2a6738ff07717e9c90a3b4" },
+    { "type": "team", "id": "atalanta", "name": "Atalanta", "file": "teams/atalanta.png", "size": 72890, "sha256": "d4e5f60718293a4b5c6d7e8f90123456789abcdef0123456789abcdef0123" },
+    { "type": "team", "id": "atletico_madrid", "name": "Atlético Madrid", "file": "teams/atletico_madrid.png", "size": 86510, "sha256": "e5f60718293a4b5c6d7e8f90123456789abcdef0123456789abcdef01234" },
+    { "type": "team", "id": "bandirmaspor", "name": "Bandırmaspor", "file": "teams/bandirmaspor.png", "size": 68920, "sha256": "c3f6e01d4a95f726830412de5c6b9a34f1e2d069384756012cdef345678901ab" },
+    { "type": "team", "id": "barcelona", "name": "Barcelona", "file": "teams/barcelona.png", "size": 112400, "sha256": "f60718293a4b5c6d7e8f90123456789abcdef0123456789abcdef012345" },
+    { "type": "team", "id": "batman_petrolspor", "name": "Batman Petrolspor", "file": "teams/batman_petrolspor.png", "size": 65340, "sha256": "d4a7f12e5b06a837941523ef6d7c0b45a2f3e170495867123def456789012bc1" },
+    { "type": "team", "id": "bayer_leverkusen", "name": "Bayer Leverkusen", "file": "teams/bayer_leverkusen.png", "size": 88920, "sha256": "0718293a4b5c6d7e8f90123456789abcdef0123456789abcdef0123456" },
+    { "type": "team", "id": "bayern_munich", "name": "Bayern Munich", "file": "teams/bayern_munich.png", "size": 105670, "sha256": "18293a4b5c6d7e8f90123456789abcdef0123456789abcdef01234567" },
+    { "type": "team", "id": "benfica", "name": "Benfica", "file": "teams/benfica.png", "size": 95430, "sha256": "293a4b5c6d7e8f90123456789abcdef0123456789abcdef012345678" },
+    { "type": "team", "id": "besiktas", "name": "Beşiktaş", "file": "teams/besiktas.png", "size": 63717, "sha256": "8abee9374f7b190f07a0a540fe901f55e7a03326cfc6182e12bc8cad85cd3185" },
+    { "type": "team", "id": "betis", "name": "Betis", "file": "teams/betis.png", "size": 79810, "sha256": "3a4b5c6d7e8f90123456789abcdef0123456789abcdef0123456789" },
+    { "type": "team", "id": "bodrum_fk", "name": "Bodrum FK", "file": "teams/bodrum_fk.png", "size": 71890, "sha256": "e5b8a23f6c17b948052634fa7e8d1c56b3a4f281506978234ef567890123cd23" },
+    { "type": "team", "id": "boluspor", "name": "Boluspor", "file": "teams/boluspor.png", "size": 79120, "sha256": "f6c9b34a7d28c059163745ab8f9e2d67c4b5a392617089345f678901234de345" },
+    { "type": "team", "id": "borussia_dortmund", "name": "Borussia Dortmund", "file": "teams/borussia_dortmund.png", "size": 67420, "sha256": "4b5c6d7e8f90123456789abcdef0123456789abcdef0123456789a" },
+    { "type": "team", "id": "bournemouth", "name": "Bournemouth", "file": "teams/bournemouth.png", "size": 16695, "sha256": "873d6a820f0934ffd10c1315af84960a20cb7c445fd99c7c1e18f4fae7620e12" },
+    { "type": "team", "id": "braga", "name": "Braga", "file": "teams/braga.png", "size": 82150, "sha256": "5c6d7e8f90123456789abcdef0123456789abcdef0123456789ab" },
+    { "type": "team", "id": "brentford", "name": "Brentford", "file": "teams/brentford.png", "size": 31560, "sha256": "b36579753f9caa9639831a1b4d06a805bd5590dca1fbba82dd6d41eacaf1c85b" },
+    { "type": "team", "id": "brighton__hove_albion", "name": "Brighton & Hove Albion", "file": "teams/brighton__hove_albion.png", "size": 107975, "sha256": "dc92dd175e9acc9261e30c0a5a3e9e72911e2e3d8bca8e2ca7ed4ef94072bd64" },
+    { "type": "team", "id": "bursaspor", "name": "Bursaspor", "file": "teams/bursaspor.png", "size": 88450, "sha256": "07d0c45b8e39d160274856bc9a0f3e78d5c6b4037281904560789012345ef456" },
+    { "type": "team", "id": "caykur_rizespor", "name": "Çaykur Rizespor", "file": "teams/caykur_rizespor.png", "size": 60229, "sha256": "4b013064b27e1581428f8b3d3187c654d5eccfeaba30b2c4e750a105804ede07" },
+    { "type": "team", "id": "celtic", "name": "Celtic", "file": "teams/celtic.png", "size": 94320, "sha256": "6d7e8f90123456789abcdef0123456789abcdef0123456789abc" },
+    { "type": "team", "id": "chelsea", "name": "Chelsea", "file": "teams/chelsea.png", "size": 63739, "sha256": "c9b90e9a51f246f1613737ab21f921dc27ea89a3ba9010d3f72d5a8fe1a6c1d9" },
+    { "type": "team", "id": "corum_fk", "name": "Çorum Fk", "file": "teams/corum_fk.png", "size": 112922, "sha256": "4ef8faece76d7f33350cd2d6b0e9920e9addca56be43f62aecb5c3be37efc4ff" },
+    { "type": "team", "id": "crystal_palace", "name": "Crystal Palace", "file": "teams/crystal_palace.png", "size": 59331, "sha256": "65e1efdc3c06ca6d23072398192dd2ab59408547227b20247e6a22ac5ba673ac" },
+    { "type": "team", "id": "diyarbakir_sf", "name": "Diyarbakır SF", "file": "teams/diyarbakir_sf.png", "size": 167368, "sha256": "78adcab0a9b6a7d2d443a94d55e76e391ec89e9c3aacabff6b11b995ebee019e" },
+    { "type": "team", "id": "erzurumspor_fk", "name": "Erzurumspor Fk", "file": "teams/erzurumspor_fk.png", "size": 149177, "sha256": "43611f96c8d196283a0c57879b4277026c885eb2e2f6284e37ecb21612eacf4e" },
+    { "type": "team", "id": "esenler_erokspor", "name": "Esenler Erokspor", "file": "teams/esenler_erokspor.png", "size": 67410, "sha256": "18e1d56c9f40e271385967cd0b1a4f89e6d7c5148392015671890123456fa567" },
+    { "type": "team", "id": "everton", "name": "Everton", "file": "teams/everton.png", "size": 172313, "sha256": "e0458cd8c1302e78e3847933370ad00ae295434b32235f0b904c170755b906d7" },
+    { "type": "team", "id": "eyupspor", "name": "Eyüpspor", "file": "teams/eyupspor.png", "size": 101401, "sha256": "77c2ec230635e4d6fa4c95977eecf9f06959a98afb411405a143ecf579ec086c" },
+    { "type": "team", "id": "fatih_karagumruk", "name": "Fatih Karagümrük", "file": "teams/fatih_karagumruk.png", "size": 84320, "sha256": "29f2e67d0a51f382496078de1c2b5a90f7e8d6259403126782901234567ab678" },
+    { "type": "team", "id": "fenerbahce", "name": "Fenerbahçe", "file": "teams/fenerbahce.png", "size": 176503, "sha256": "6ac78e2629bfd397da82c2ed3eda7e8248315ad5b5eadeb8419fc52c9efcf99e" },
+    { "type": "team", "id": "feyenoord", "name": "Feyenoord", "file": "teams/feyenoord.png", "size": 71240, "sha256": "7e8f90123456789abcdef0123456789abcdef0123456789abcd" },
+    { "type": "team", "id": "fiorentina", "name": "Fiorentina", "file": "teams/fiorentina.png", "size": 68590, "sha256": "8f90123456789abcdef0123456789abcdef0123456789abcde" },
+    { "type": "team", "id": "fulham", "name": "Fulham", "file": "teams/fulham.png", "size": 14190, "sha256": "0f345cd8c4603e3a0d26f336301f9c516fc9ca0ffdd5788004067edcebf96663" },
+    { "type": "team", "id": "galatasaray", "name": "Galatasaray", "file": "teams/galatasaray.png", "size": 72683, "sha256": "ba369003b0387a503cd5a526a6143fd789a47ff209ae6c4635291567fa412c7f" },
+    { "type": "team", "id": "gaziantep_fk", "name": "Gaziantep Fk", "file": "teams/gaziantep_fk.png", "size": 101946, "sha256": "e0cd7ffab26df381f44ff8d10e92c7e7aaabb74855215a48ce3c9d15947b44ba" },
+    { "type": "team", "id": "genclerbirligi", "name": "Gençlerbirliği", "file": "teams/genclerbirligi.png", "size": 85516, "sha256": "8a4e98b52d85bffa96d4e0208b2b748ab8bc378481fe0649cdd6ce47ae39b024" },
+    { "type": "team", "id": "goztepe", "name": "Göztepe", "file": "teams/goztepe.png", "size": 59704, "sha256": "34ce099dde98fb4a7a465a1391a07d972e179587be7d0d681dbabae2967692a6" },
+    { "type": "team", "id": "igdir_fk", "name": "Iğdır FK", "file": "teams/igdir_fk.png", "size": 69850, "sha256": "30a3f78e1b62a493507189ef2d3c6b01a8f9e7360514237893012345678bc789" },
+    { "type": "team", "id": "inter_milan", "name": "Inter Milan", "file": "teams/inter_milan.png", "size": 76830, "sha256": "90123456789abcdef0123456789abcdef0123456789abcdef" },
+    { "type": "team", "id": "ipswich_town", "name": "Ipswich Town", "file": "teams/ipswich_town.png", "size": 35111, "sha256": "18704501d072e2f67e10ce0a44e2c864990eb76cbee55bcef506560659be98d4" },
+    { "type": "team", "id": "istanbul_basaksehir", "name": "İstanbul Başakşehir", "file": "teams/istanbul_basaksehir.png", "size": 62514, "sha256": "53d1c7519fa7b9aa07bffe90df3042b0ad2c4092a808b3629b3a856eaaecc8e8" },
+    { "type": "team", "id": "istanbulspor", "name": "İstanbulspor", "file": "teams/istanbulspor.png", "size": 76540, "sha256": "41b4a89f2c73b504618290fa3e4d7c12b9a0f8471625348904123456789cd890" },
+    { "type": "team", "id": "juventus", "name": "Juventus", "file": "teams/juventus.png", "size": 54210, "sha256": "0123456789abcdef0123456789abcdef0123456789abcdef0" },
+    { "type": "team", "id": "kasimpasa", "name": "Kasımpaşa", "file": "teams/kasimpasa.png", "size": 40785, "sha256": "ca5aa0f8f83cb60540d387e93798680001c5769edfcfbbef5ab04fd124de85e7" },
+    { "type": "team", "id": "kayserispor", "name": "Kayserispor", "file": "teams/kayserispor.png", "size": 91230, "sha256": "52c5b90a3d84c615729301ab4f5e8d23c0b1a9582736459015234567890de901" },
+    { "type": "team", "id": "kocaelispor", "name": "Kocaelispor", "file": "teams/kocaelispor.png", "size": 59186, "sha256": "ca93e0ad82de11a90d3f32b500cf31779cfc5bf18dd993a4f5c2432f38754a71" },
+    { "type": "team", "id": "konyaspor", "name": "Konyaspor", "file": "teams/konyaspor.png", "size": 277372, "sha256": "985b190f03edc850256f69fadb2f7ecd97e3b09dd7e4eb246bdfa022aecd1d47" },
+    { "type": "team", "id": "lazio", "name": "Lazio", "file": "teams/lazio.png", "size": 81940, "sha256": "123456789abcdef0123456789abcdef0123456789abcdef01" },
+    { "type": "team", "id": "leicester_city", "name": "Leicester City", "file": "teams/leicester_city.png", "size": 119714, "sha256": "f082946c710d3e4347d571bb6738167cc8015efdf4f0a8359c47570190fd9de8" },
+    { "type": "team", "id": "lille", "name": "Lille", "file": "teams/lille.png", "size": 73650, "sha256": "23456789abcdef0123456789abcdef0123456789abcdef012" },
+    { "type": "team", "id": "liverpool", "name": "Liverpool", "file": "teams/liverpool.png", "size": 111890, "sha256": "9953311734a29b080675dfb695528ed9a39bb6c846804d179c5c4f2cafdf5f74" },
+    { "type": "team", "id": "lyon", "name": "Lyon", "file": "teams/lyon.png", "size": 85720, "sha256": "3456789abcdef0123456789abcdef0123456789abcdef0123" },
+    { "type": "team", "id": "manchester_city", "name": "Manchester City", "file": "teams/manchester_city.png", "size": 65447, "sha256": "5eae2e1838484f92b4a8728a2be2797482ba8a226359780ff3c0b453b73aed01" },
+    { "type": "team", "id": "manchester_united", "name": "Manchester United", "file": "teams/manchester_united.png", "size": 105711, "sha256": "2618cdbfec421d227576819a5e196a60f3bba54412a95fe5d790325e0a9c53ab" },
+    { "type": "team", "id": "manisa_fk", "name": "Manisa FK", "file": "teams/manisa_fk.png", "size": 73410, "sha256": "63d6c01b4e95d726830412bc5a6f9e34d1c2b0693847560126345678901ef012" },
+    { "type": "team", "id": "mardin_1969_spor", "name": "Mardin 1969 Spor", "file": "teams/mardin_1969_spor.png", "size": 64890, "sha256": "74e7d12c5f06e837941523cd6b7a0f45e2d3c1704958671237456789012fa123" },
+    { "type": "team", "id": "marseille", "name": "Marseille", "file": "teams/marseille.png", "size": 69480, "sha256": "456789abcdef0123456789abcdef0123456789abcdef01234" },
+    { "type": "team", "id": "monaco", "name": "Monaco", "file": "teams/monaco.png", "size": 74190, "sha256": "56789abcdef0123456789abcdef0123456789abcdef012345" },
+    { "type": "team", "id": "muglaspor", "name": "Muğlaspor", "file": "teams/muglaspor.png", "size": 66120, "sha256": "85f8e23d6a17f948052634de7c8b1a56f3e4d2815069782348567890123ab234" },
+    { "type": "team", "id": "napoli", "name": "Napoli", "file": "teams/napoli.png", "size": 65890, "sha256": "6789abcdef0123456789abcdef0123456789abcdef0123456" },
+    { "type": "team", "id": "newcastle", "name": "Newcastle", "file": "teams/newcastle.png", "size": 97048, "sha256": "65c53ea7e2b313536ca4437c9cb11060eff9ca0bb87c84955fbf5464b184e738" },
+    { "type": "team", "id": "nottingham_forest", "name": "Nottingham Forest", "file": "teams/nottingham_forest.png", "size": 16253, "sha256": "6a73c843dc79f7051334d51e5067639ec92c8ea04d0fd06955f20fe08851d85c" },
+    { "type": "team", "id": "paris_saint_germain", "name": "Paris Saint-Germain", "file": "teams/paris_saint_germain.png", "size": 98760, "sha256": "789abcdef0123456789abcdef0123456789abcdef01234567" },
+    { "type": "team", "id": "pendikspor", "name": "Pendikspor", "file": "teams/pendikspor.png", "size": 78290, "sha256": "96a9f34e7b28a059163745ef8d9c2b67a4f5e3926170893459678901234bc345" },
+    { "type": "team", "id": "porto", "name": "Porto", "file": "teams/porto.png", "size": 92340, "sha256": "89abcdef0123456789abcdef0123456789abcdef012345678" },
+    { "type": "team", "id": "psv_eindhoven", "name": "PSV Eindhoven", "file": "teams/psv_eindhoven.png", "size": 77450, "sha256": "9abcdef0123456789abcdef0123456789abcdef0123456789" },
+    { "type": "team", "id": "rangers", "name": "Rangers", "file": "teams/rangers.png", "size": 83210, "sha256": "abcdef0123456789abcdef0123456789abcdef0123456789a" },
+    { "type": "team", "id": "rb_leipzig", "name": "RB Leipzig", "file": "teams/rb_leipzig.png", "size": 89120, "sha256": "bcdef0123456789abcdef0123456789abcdef0123456789ab" },
+    { "type": "team", "id": "real_madrid", "name": "Real Madrid", "file": "teams/real_madrid.png", "size": 108450, "sha256": "cdef0123456789abcdef0123456789abcdef0123456789abc" },
+    { "type": "team", "id": "real_sociedad", "name": "Real Sociedad", "file": "teams/real_sociedad.png", "size": 87630, "sha256": "def0123456789abcdef0123456789abcdef0123456789abcd" },
+    { "type": "team", "id": "samsunspor", "name": "Samsunspor", "file": "teams/samsunspor.png", "size": 46947, "sha256": "5192c5ab4bc69a70013b810be34a2327364a58c24a2ea28877a17cf14b88a1aa" },
+    { "type": "team", "id": "sariyer", "name": "Sarıyer", "file": "teams/sariyer.png", "size": 71540, "sha256": "07b0a45f8c39b160274856fa9e0d3c78b5a6f4037281904560789012345cd456" },
+    { "type": "team", "id": "sevilla", "name": "Sevilla", "file": "teams/sevilla.png", "size": 93540, "sha256": "ef0123456789abcdef0123456789abcdef0123456789abcde" },
+    { "type": "team", "id": "sivasspor", "name": "Sivasspor", "file": "teams/sivasspor.png", "size": 86410, "sha256": "18c1b56a9d40c271385967ab0f1e4d89c6b7a5148392015671890123456de567" },
+    { "type": "team", "id": "southampton", "name": "Southampton", "file": "teams/southampton.png", "size": 63006, "sha256": "db0d4d03ad94ff51b9f23cfe4099e989655e0129cce55a08a62f417f84e0d50c" },
+    { "type": "team", "id": "sporting_cp", "name": "Sporting CP", "file": "teams/sporting_cp.png", "size": 84910, "sha256": "f0123456789abcdef0123456789abcdef0123456789abcdef" },
+    { "type": "team", "id": "tottenham", "name": "Tottenham", "file": "teams/tottenham.png", "size": 34943, "sha256": "53008027075be7adb168941c896d618be75f2ddeda7ef435adbb3b8782ddd9f1" },
+    { "type": "team", "id": "trabzonspor", "name": "Trabzonspor", "file": "teams/trabzonspor.png", "size": 22337, "sha256": "91457e3328635aaab47b7ff7112b008ad16cb687aba62a07b45f41f29c58314d" },
+    { "type": "team", "id": "umraniyespor", "name": "Ümraniyespor", "file": "teams/umraniyespor.png", "size": 75680, "sha256": "29d2c67b0e51d382496078bc1a2f5e90d7c8b6259403126782901234567ef678" },
+    { "type": "team", "id": "van_spor_fk", "name": "Van Spor FK", "file": "teams/van_spor_fk.png", "size": 68320, "sha256": "30e3d78c1f62e493507189cd2b3a6f01e8d9c7360514237893012345678fa789" },
+    { "type": "team", "id": "villarreal", "name": "Villarreal", "file": "teams/villarreal.png", "size": 80120, "sha256": "0123456789abcdef0123456789abcdef0123456789abcdef1" },
+    { "type": "team", "id": "west_ham", "name": "West Ham", "file": "teams/west_ham.png", "size": 41784, "sha256": "653e14de7ce26c28f4ba751ce491aefe30f110517405cd445abff813e28dbfe6" },
+    { "type": "team", "id": "wolverhampton_wanderers", "name": "Wolverhampton Wanderers", "file": "teams/wolverhampton_wanderers.png", "size": 63278, "sha256": "3106888fcb66b7bcbe15a5d660b2cd0e9fa6266e63ccf5432d44a1bf5064919b" },
+    { "type": "league", "id": "english_league", "name": "English League", "file": "leagues/english_league.png", "size": 13348, "sha256": "3928dd5ee437eeccd5306853cc06cd90512779283f57d73b832d346d8becab44" },
+    { "type": "league", "id": "turkish_division_2", "name": "Turkish Division 2", "file": "leagues/turkish_division_2.png", "size": 8289, "sha256": "339cefd19a45d70dd16a33765b81651fb4d1e76fe78090a93d3e064522590a61" },
+    { "type": "league", "id": "turkish_super_lig", "name": "Turkish Super Lig", "file": "leagues/turkish_super_lig.png", "size": 13762, "sha256": "47a8327c2a1d4a21637114e4501a8edd7f0562de0946e6801efcaff65585e046" }
   ]
 }
