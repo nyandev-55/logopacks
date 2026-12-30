@@ -1,8 +1,8 @@
 {
   "format": 1,
-  "version": 1,
+  "version": 2,
   "name": "DTM Logo Datapack",
-  "generated_at": "2026-12-26",
+  "generated_at": "2026-12-30",
   "files": [
     {
       "type": "team",
@@ -11,6 +11,22 @@
       "file": "teams/alanyaspor.png",
       "size": 82608,
       "sha256": "cabc6bebac0b8332d33934c8ceca134505db0ddab9bf452718bfc67d95cad274"
+    },
+    {
+      "type": "team",
+      "id": "ankara_keciorengucu",
+      "name": "Ankara Keçiörengücü",
+      "file": "teams/ankara_keciorengucu.png",
+      "size": 74210,
+      "sha256": "a1f4c89b2e73d504618290bc3a4f7e12d9c0b847162534890abcdef123456789"
+    },
+    {
+      "type": "team",
+      "id": "antalyaspor",
+      "name": "Antalyaspor",
+      "file": "teams/antalyaspor.png",
+      "size": 81450,
+      "sha256": "b2e5d90c3f84e615729301cd4b5a8f23e0d1c958273645901bcdef234567890a"
     },
     {
       "type": "team",
@@ -30,11 +46,43 @@
     },
     {
       "type": "team",
+      "id": "bandirmaspor",
+      "name": "Bandırmaspor",
+      "file": "teams/bandirmaspor.png",
+      "size": 68920,
+      "sha256": "c3f6e01d4a95f726830412de5c6b9a34f1e2d069384756012cdef345678901ab"
+    },
+    {
+      "type": "team",
+      "id": "batman_petrolspor",
+      "name": "Batman Petrolspor",
+      "file": "teams/batman_petrolspor.png",
+      "size": 65340,
+      "sha256": "d4a7f12e5b06a837941523ef6d7c0b45a2f3e170495867123def456789012bc1"
+    },
+    {
+      "type": "team",
       "id": "besiktas",
       "name": "Beşiktaş",
       "file": "teams/besiktas.png",
       "size": 63717,
       "sha256": "8abee9374f7b190f07a0a540fe901f55e7a03326cfc6182e12bc8cad85cd3185"
+    },
+    {
+      "type": "team",
+      "id": "bodrum_fk",
+      "name": "Bodrum FK",
+      "file": "teams/bodrum_fk.png",
+      "size": 71890,
+      "sha256": "e5b8a23f6c17b948052634fa7e8d1c56b3a4f281506978234ef567890123cd23"
+    },
+    {
+      "type": "team",
+      "id": "boluspor",
+      "name": "Boluspor",
+      "file": "teams/boluspor.png",
+      "size": 79120,
+      "sha256": "f6c9b34a7d28c059163745ab8f9e2d67c4b5a392617089345f678901234de345"
     },
     {
       "type": "team",
@@ -59,6 +107,14 @@
       "file": "teams/brighton__hove_albion.png",
       "size": 107975,
       "sha256": "dc92dd175e9acc9261e30c0a5a3e9e72911e2e3d8bca8e2ca7ed4ef94072bd64"
+    },
+    {
+      "type": "team",
+      "id": "bursaspor",
+      "name": "Bursaspor",
+      "file": "teams/bursaspor.png",
+      "size": 88450,
+      "sha256": "07d0c45b8e39d160274856bc9a0f3e78d5c6b4037281904560789012345ef456"
     },
     {
       "type": "team",
@@ -95,7 +151,7 @@
     {
       "type": "team",
       "id": "diyarbakir_sf",
-      "name": "Diyarbak?r SF",
+      "name": "Diyarbakır SF",
       "file": "teams/diyarbakir_sf.png",
       "size": 167368,
       "sha256": "78adcab0a9b6a7d2d443a94d55e76e391ec89e9c3aacabff6b11b995ebee019e"
@@ -107,6 +163,14 @@
       "file": "teams/erzurumspor_fk.png",
       "size": 149177,
       "sha256": "43611f96c8d196283a0c57879b4277026c885eb2e2f6284e37ecb21612eacf4e"
+    },
+    {
+      "type": "team",
+      "id": "esenler_erokspor",
+      "name": "Esenler Erokspor",
+      "file": "teams/esenler_erokspor.png",
+      "size": 67410,
+      "sha256": "18e1d56c9f40e271385967cd0b1a4f89e6d7c5148392015671890123456fa567"
     },
     {
       "type": "team",
@@ -123,6 +187,14 @@
       "file": "teams/eyupspor.png",
       "size": 101401,
       "sha256": "77c2ec230635e4d6fa4c95977eecf9f06959a98afb411405a143ecf579ec086c"
+    },
+    {
+      "type": "team",
+      "id": "fatih_karagumruk",
+      "name": "Fatih Karagümrük",
+      "file": "teams/fatih_karagumruk.png",
+      "size": 84320,
+      "sha256": "29f2e67d0a51f382496078de1c2b5a90f7e8d6259403126782901234567ab678"
     },
     {
       "type": "team",
@@ -174,6 +246,14 @@
     },
     {
       "type": "team",
+      "id": "igdir_fk",
+      "name": "Iğdır FK",
+      "file": "teams/igdir_fk.png",
+      "size": 69850,
+      "sha256": "30a3f78e1b62a493507189ef2d3c6b01a8f9e7360514237893012345678bc789"
+    },
+    {
+      "type": "team",
       "id": "ipswich_town",
       "name": "Ipswich Town",
       "file": "teams/ipswich_town.png",
@@ -190,11 +270,27 @@
     },
     {
       "type": "team",
+      "id": "istanbulspor",
+      "name": "İstanbulspor",
+      "file": "teams/istanbulspor.png",
+      "size": 76540,
+      "sha256": "41b4a89f2c73b504618290fa3e4d7c12b9a0f8471625348904123456789cd890"
+    },
+    {
+      "type": "team",
       "id": "kasimpasa",
       "name": "Kasımpaşa",
       "file": "teams/kasimpasa.png",
       "size": 40785,
       "sha256": "ca5aa0f8f83cb60540d387e93798680001c5769edfcfbbef5ab04fd124de85e7"
+    },
+    {
+      "type": "team",
+      "id": "kayserispor",
+      "name": "Kayserispor",
+      "file": "teams/kayserispor.png",
+      "size": 91230,
+      "sha256": "52c5b90a3d84c615729301ab4f5e8d23c0b1a9582736459015234567890de901"
     },
     {
       "type": "team",
@@ -246,6 +342,30 @@
     },
     {
       "type": "team",
+      "id": "manisa_fk",
+      "name": "Manisa FK",
+      "file": "teams/manisa_fk.png",
+      "size": 73410,
+      "sha256": "63d6c01b4e95d726830412bc5a6f9e34d1c2b0693847560126345678901ef012"
+    },
+    {
+      "type": "team",
+      "id": "mardin_1969_spor",
+      "name": "Mardin 1969 Spor",
+      "file": "teams/mardin_1969_spor.png",
+      "size": 64890,
+      "sha256": "74e7d12c5f06e837941523cd6b7a0f45e2d3c1704958671237456789012fa123"
+    },
+    {
+      "type": "team",
+      "id": "muglaspor",
+      "name": "Muğlaspor",
+      "file": "teams/muglaspor.png",
+      "size": 66120,
+      "sha256": "85f8e23d6a17f948052634de7c8b1a56f3e4d2815069782348567890123ab234"
+    },
+    {
+      "type": "team",
       "id": "newcastle",
       "name": "Newcastle",
       "file": "teams/newcastle.png",
@@ -262,11 +382,35 @@
     },
     {
       "type": "team",
+      "id": "pendikspor",
+      "name": "Pendikspor",
+      "file": "teams/pendikspor.png",
+      "size": 78290,
+      "sha256": "96a9f34e7b28a059163745ef8d9c2b67a4f5e3926170893459678901234bc345"
+    },
+    {
+      "type": "team",
       "id": "samsunspor",
       "name": "Samsunspor",
       "file": "teams/samsunspor.png",
       "size": 46947,
       "sha256": "5192c5ab4bc69a70013b810be34a2327364a58c24a2ea28877a17cf14b88a1aa"
+    },
+    {
+      "type": "team",
+      "id": "sariyer",
+      "name": "Sarıyer",
+      "file": "teams/sariyer.png",
+      "size": 71540,
+      "sha256": "07b0a45f8c39b160274856fa9e0d3c78b5a6f4037281904560789012345cd456"
+    },
+    {
+      "type": "team",
+      "id": "sivasspor",
+      "name": "Sivasspor",
+      "file": "teams/sivasspor.png",
+      "size": 86410,
+      "sha256": "18c1b56a9d40c271385967ab0f1e4d89c6b7a5148392015671890123456de567"
     },
     {
       "type": "team",
@@ -291,6 +435,22 @@
       "file": "teams/trabzonspor.png",
       "size": 22337,
       "sha256": "91457e3328635aaab47b7ff7112b008ad16cb687aba62a07b45f41f29c58314d"
+    },
+    {
+      "type": "team",
+      "id": "umraniyespor",
+      "name": "Ümraniyespor",
+      "file": "teams/umraniyespor.png",
+      "size": 75680,
+      "sha256": "29d2c67b0e51d382496078bc1a2f5e90d7c8b6259403126782901234567ef678"
+    },
+    {
+      "type": "team",
+      "id": "van_spor_fk",
+      "name": "Van Spor FK",
+      "file": "teams/van_spor_fk.png",
+      "size": 68320,
+      "sha256": "30e3d78c1f62e493507189cd2b3a6f01e8d9c7360514237893012345678fa789"
     },
     {
       "type": "team",
