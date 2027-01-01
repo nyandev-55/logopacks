@@ -1,8 +1,8 @@
 {
   "format": 1,
-  "version": 2,
+  "version": 3,
   "name": "DTM Logo Datapack",
-  "generated_at": "2026-12-30",
+  "generated_at": "2027-01-01",
   "files": [
     {
       "type": "team",
@@ -733,6 +733,422 @@
       "sha256": ""
     },
     {
+      "type": "team",
+      "id": "athletic_bilbao",
+      "name": "Athletic Bilbao",
+      "file": "teams/athletic_bilbao.png",
+      "size": 80000,
+      "sha256": ""
+    },
+    {
+      "type": "team",
+      "id": "girona",
+      "name": "Girona FC",
+      "file": "teams/girona.png",
+      "size": 80000,
+      "sha256": ""
+    },
+    {
+      "type": "team",
+      "id": "valencia",
+      "name": "Valencia CF",
+      "file": "teams/valencia.png",
+      "size": 80000,
+      "sha256": ""
+    },
+    {
+      "type": "team",
+      "id": "celta_vigo",
+      "name": "RC Celta de Vigo",
+      "file": "teams/celta_vigo.png",
+      "size": 80000,
+      "sha256": ""
+    },
+    {
+      "type": "team",
+      "id": "osasuna",
+      "name": "CA Osasuna",
+      "file": "teams/osasuna.png",
+      "size": 80000,
+      "sha256": ""
+    },
+    {
+      "type": "team",
+      "id": "getafe",
+      "name": "Getafe CF",
+      "file": "teams/getafe.png",
+      "size": 80000,
+      "sha256": ""
+    },
+    {
+      "type": "team",
+      "id": "rayo_vallecano",
+      "name": "Rayo Vallecano",
+      "file": "teams/rayo_vallecano.png",
+      "size": 80000,
+      "sha256": ""
+    },
+    {
+      "type": "team",
+      "id": "mallorca",
+      "name": "RCD Mallorca",
+      "file": "teams/mallorca.png",
+      "size": 80000,
+      "sha256": ""
+    },
+    {
+      "type": "team",
+      "id": "alaves",
+      "name": "Deportivo Alavés",
+      "file": "teams/alaves.png",
+      "size": 80000,
+      "sha256": ""
+    },
+    {
+      "type": "team",
+      "id": "las_palmas",
+      "name": "UD Las Palmas",
+      "file": "teams/las_palmas.png",
+      "size": 80000,
+      "sha256": ""
+    },
+    {
+      "type": "team",
+      "id": "espanyol",
+      "name": "RCD Espanyol",
+      "file": "teams/espanyol.png",
+      "size": 80000,
+      "sha256": ""
+    },
+    {
+      "type": "team",
+      "id": "leganes",
+      "name": "CD Leganés",
+      "file": "teams/leganes.png",
+      "size": 80000,
+      "sha256": ""
+    },
+    {
+      "type": "team",
+      "id": "valladolid",
+      "name": "Real Valladolid",
+      "file": "teams/valladolid.png",
+      "size": 80000,
+      "sha256": ""
+    },
+    {
+      "type": "team",
+      "id": "bologna",
+      "name": "Bologna FC 1909",
+      "file": "teams/bologna.png",
+      "size": 80000,
+      "sha256": ""
+    },
+    {
+      "type": "team",
+      "id": "torino",
+      "name": "Torino FC",
+      "file": "teams/torino.png",
+      "size": 80000,
+      "sha256": ""
+    },
+    {
+      "type": "team",
+      "id": "udinese",
+      "name": "Udinese Calcio",
+      "file": "teams/udinese.png",
+      "size": 80000,
+      "sha256": ""
+    },
+    {
+      "type": "team",
+      "id": "genoa",
+      "name": "Genoa CFC",
+      "file": "teams/genoa.png",
+      "size": 80000,
+      "sha256": ""
+    },
+    {
+      "type": "team",
+      "id": "monza",
+      "name": "AC Monza",
+      "file": "teams/monza.png",
+      "size": 80000,
+      "sha256": ""
+    },
+    {
+      "type": "team",
+      "id": "lecce",
+      "name": "US Lecce",
+      "file": "teams/lecce.png",
+      "size": 80000,
+      "sha256": ""
+    },
+    {
+      "type": "team",
+      "id": "verona",
+      "name": "Hellas Verona FC",
+      "file": "teams/verona.png",
+      "size": 80000,
+      "sha256": ""
+    },
+    {
+      "type": "team",
+      "id": "cagliari",
+      "name": "Cagliari Calcio",
+      "file": "teams/cagliari.png",
+      "size": 80000,
+      "sha256": ""
+    },
+    {
+      "type": "team",
+      "id": "empoli",
+      "name": "Empoli FC",
+      "file": "teams/empoli.png",
+      "size": 80000,
+      "sha256": ""
+    },
+    {
+      "type": "team",
+      "id": "parma",
+      "name": "Parma Calcio 1913",
+      "file": "teams/parma.png",
+      "size": 80000,
+      "sha256": ""
+    },
+    {
+      "type": "team",
+      "id": "como",
+      "name": "Como 1907",
+      "file": "teams/como.png",
+      "size": 80000,
+      "sha256": ""
+    },
+    {
+      "type": "team",
+      "id": "venezia",
+      "name": "Venezia FC",
+      "file": "teams/venezia.png",
+      "size": 80000,
+      "sha256": ""
+    },
+    {
+      "type": "team",
+      "id": "nice",
+      "name": "OGC Nice",
+      "file": "teams/nice.png",
+      "size": 80000,
+      "sha256": ""
+    },
+    {
+      "type": "team",
+      "id": "lens",
+      "name": "RC Lens",
+      "file": "teams/lens.png",
+      "size": 80000,
+      "sha256": ""
+    },
+    {
+      "type": "team",
+      "id": "rennes",
+      "name": "Stade Rennais FC",
+      "file": "teams/rennes.png",
+      "size": 80000,
+      "sha256": ""
+    },
+    {
+      "type": "team",
+      "id": "brest",
+      "name": "Stade Brestois 29",
+      "file": "teams/brest.png",
+      "size": 80000,
+      "sha256": ""
+    },
+    {
+      "type": "team",
+      "id": "reims",
+      "name": "Stade de Reims",
+      "file": "teams/reims.png",
+      "size": 80000,
+      "sha256": ""
+    },
+    {
+      "type": "team",
+      "id": "strasbourg",
+      "name": "RC Strasbourg Alsace",
+      "file": "teams/strasbourg.png",
+      "size": 80000,
+      "sha256": ""
+    },
+    {
+      "type": "team",
+      "id": "toulouse",
+      "name": "Toulouse FC",
+      "file": "teams/toulouse.png",
+      "size": 80000,
+      "sha256": ""
+    },
+    {
+      "type": "team",
+      "id": "nantes",
+      "name": "FC Nantes",
+      "file": "teams/nantes.png",
+      "size": 80000,
+      "sha256": ""
+    },
+    {
+      "type": "team",
+      "id": "montpellier",
+      "name": "Montpellier HSC",
+      "file": "teams/montpellier.png",
+      "size": 80000,
+      "sha256": ""
+    },
+    {
+      "type": "team",
+      "id": "auxerre",
+      "name": "AJ Auxerre",
+      "file": "teams/auxerre.png",
+      "size": 80000,
+      "sha256": ""
+    },
+    {
+      "type": "team",
+      "id": "angers",
+      "name": "Angers SCO",
+      "file": "teams/angers.png",
+      "size": 80000,
+      "sha256": ""
+    },
+    {
+      "type": "team",
+      "id": "saint_etienne",
+      "name": "AS Saint-Étienne",
+      "file": "teams/saint_etienne.png",
+      "size": 80000,
+      "sha256": ""
+    },
+    {
+      "type": "team",
+      "id": "le_havre",
+      "name": "Le Havre AC",
+      "file": "teams/le_havre.png",
+      "size": 80000,
+      "sha256": ""
+    },
+    {
+      "type": "team",
+      "id": "vfb_stuttgart",
+      "name": "VfB Stuttgart",
+      "file": "teams/vfb_stuttgart.png",
+      "size": 80000,
+      "sha256": ""
+    },
+    {
+      "type": "team",
+      "id": "eintracht_frankfurt",
+      "name": "Eintracht Frankfurt",
+      "file": "teams/eintracht_frankfurt.png",
+      "size": 80000,
+      "sha256": ""
+    },
+    {
+      "type": "team",
+      "id": "sc_freiburg",
+      "name": "SC Freiburg",
+      "file": "teams/sc_freiburg.png",
+      "size": 80000,
+      "sha256": ""
+    },
+    {
+      "type": "team",
+      "id": "vfl_wolfsburg",
+      "name": "VfL Wolfsburg",
+      "file": "teams/vfl_wolfsburg.png",
+      "size": 80000,
+      "sha256": ""
+    },
+    {
+      "type": "team",
+      "id": "borussia_monchengladbach",
+      "name": "Borussia M'gladbach",
+      "file": "teams/borussia_monchengladbach.png",
+      "size": 80000,
+      "sha256": ""
+    },
+    {
+      "type": "team",
+      "id": "tsg_hoffenheim",
+      "name": "TSG Hoffenheim",
+      "file": "teams/tsg_hoffenheim.png",
+      "size": 80000,
+      "sha256": ""
+    },
+    {
+      "type": "team",
+      "id": "werder_bremen",
+      "name": "Werder Bremen",
+      "file": "teams/werder_bremen.png",
+      "size": 80000,
+      "sha256": ""
+    },
+    {
+      "type": "team",
+      "id": "mainz_05",
+      "name": "Mainz 05",
+      "file": "teams/mainz_05.png",
+      "size": 80000,
+      "sha256": ""
+    },
+    {
+      "type": "team",
+      "id": "union_berlin",
+      "name": "Union Berlin",
+      "file": "teams/union_berlin.png",
+      "size": 80000,
+      "sha256": ""
+    },
+    {
+      "type": "team",
+      "id": "fc_augsburg",
+      "name": "FC Augsburg",
+      "file": "teams/fc_augsburg.png",
+      "size": 80000,
+      "sha256": ""
+    },
+    {
+      "type": "team",
+      "id": "vfl_bochum",
+      "name": "VfL Bochum",
+      "file": "teams/vfl_bochum.png",
+      "size": 80000,
+      "sha256": ""
+    },
+    {
+      "type": "team",
+      "id": "fc_heidenheim",
+      "name": "1. FC Heidenheim",
+      "file": "teams/fc_heidenheim.png",
+      "size": 80000,
+      "sha256": ""
+    },
+    {
+      "type": "team",
+      "id": "fc_st_pauli",
+      "name": "FC St. Pauli",
+      "file": "teams/fc_st_pauli.png",
+      "size": 80000,
+      "sha256": ""
+    },
+    {
+      "type": "team",
+      "id": "holstein_kiel",
+      "name": "Holstein Kiel",
+      "file": "teams/holstein_kiel.png",
+      "size": 80000,
+      "sha256": ""
+    },
+    {
       "type": "league",
       "id": "english_league",
       "name": "English League",
@@ -755,6 +1171,38 @@
       "file": "leagues/turkish_super_lig.png",
       "size": 13762,
       "sha256": "47a8327c2a1d4a21637114e4501a8edd7f0562de0946e6801efcaff65585e046"
+    },
+    {
+      "type": "league",
+      "id": "spanish_league",
+      "name": "Spanish League",
+      "file": "leagues/spanish_league.png",
+      "size": 8000,
+      "sha256": ""
+    },
+    {
+      "type": "league",
+      "id": "italian_league",
+      "name": "Italian League",
+      "file": "leagues/italian_league.png",
+      "size": 8000,
+      "sha256": ""
+    },
+    {
+      "type": "league",
+      "id": "french_league",
+      "name": "French League",
+      "file": "leagues/french_league.png",
+      "size": 8000,
+      "sha256": ""
+    },
+    {
+      "type": "league",
+      "id": "german_league",
+      "name": "German League",
+      "file": "leagues/german_league.png",
+      "size": 8000,
+      "sha256": ""
     }
   ]
 }
